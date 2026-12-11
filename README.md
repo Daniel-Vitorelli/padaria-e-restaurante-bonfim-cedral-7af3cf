@@ -1,2 +1,3 @@
-# padaria-e-restaurante-bonfim-cedral-7af3cf
-Restaurante em Jardim Marilia, Marilia - site oficial
+# Padaria e Restaurante Bonfim Cedral
+
+Site gerado com dados publicos do Google Maps. Layout: Restaurante.
